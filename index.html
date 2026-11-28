@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inspeção de cobertura em São Luís com drone | Vetre Fly</title>
+<meta name="description" content="Registro aéreo do telhado em voo baixo, rente à cobertura, sem ninguém subir. A partir de R$ 500, conforme o tamanho. Relatório visual até 48 horas após o voo.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0D1F3C">
+<link rel="canonical" href="https://cobertura.vetrefly.com.br/">
+<!-- OPEN GRAPH: URLs absolutas do domínio cobertura.vetrefly.com.br -->
+<meta property="og:url" content="https://cobertura.vetrefly.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Vetre Fly">
+<meta property="og:title" content="Inspeção de cobertura em São Luís com drone | Vetre Fly">
+<meta property="og:description" content="Registro aéreo do telhado em voo baixo, rente à cobertura, sem ninguém subir. A partir de R$ 500, conforme o tamanho.">
+<meta property="og:image" content="https://cobertura.vetrefly.com.br/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Inspeção de cobertura em São Luís, Vetre Fly. Telhado metálico visto em voo baixo.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Inspeção de cobertura em São Luís com drone | Vetre Fly">
+<meta name="twitter:description" content="Registro aéreo do telhado em voo baixo, rente à cobertura, sem ninguém subir. A partir de R$ 500, conforme o tamanho.">
+<meta name="twitter:image" content="https://cobertura.vetrefly.com.br/assets/og.jpg">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/img/favicon-512.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/bc700.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/b400.woff" as="font" type="font/woff" crossorigin>
+
+<!-- PIXEL META: colar aqui o código quando a campanha for ativada (pendente). Não incluir nada de terceiros antes disso. -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Vetre Fly",
+  "description": "Operadora técnica de drone em São Luís, MA. Inspeção visual de cobertura em voo baixo.",
+  "telephone": "+55 98 99102-0193",
+  "url": "https://vetrefly.com.br",
+  "areaServed": {
+    "@type": "AdministrativeArea",
+    "name": "São Luís, MA"
+  }
+}
+</script>
+
+<style>
+@font-face{font-family:"Barlow";font-weight:400;font-style:normal;font-display:swap;src:url(assets/fonts/b400.woff) format("woff")}
+@font-face{font-family:"Barlow";font-weight:500;font-style:normal;font-display:swap;src:url(assets/fonts/b500.woff) format("woff")}
+@font-face{font-family:"Barlow";font-weight:600;font-style:normal;font-display:swap;src:url(assets/fonts/b600.woff) format("woff")}
+@font-face{font-family:"Barlow Condensed";font-weight:600;font-style:normal;font-display:swap;src:url(assets/fonts/bc600.woff) format("woff")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-style:normal;font-display:swap;src:url(assets/fonts/bc700.woff) format("woff")}
+
+:root{
+  --c1:#0D1F3C; --c2:#1A3461; --c3:#2B4F8A; --c4:#4A72B0; --c5:#C8D8F0; --c6:#F0F4FA; --w:#fff;
+  --body:"Barlow",Helvetica,Arial,sans-serif;
+  --head:"Barlow Condensed","Arial Narrow",Helvetica,Arial,sans-serif;
+  --gut:20px; --max:1120px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.55;color:var(--c1);background:var(--w);padding-bottom:84px;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;font-family:var(--head);font-weight:700;color:var(--c1);margin:0;line-height:1.05;letter-spacing:.005em}
+h1{font-size:clamp(36px,10vw,68px)}
+h2{font-size:clamp(32px,7.5vw,46px)}
+h3{font-size:22px;line-height:1.15}
+p{margin:0 0 1em}
+ul,ol{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--c4);outline-offset:3px}
+.dark :focus-visible,.bar :focus-visible{outline-color:var(--c5)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--c1);color:#fff;padding:10px 14px;z-index:100}
+.skip:focus{left:8px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+section{padding:56px 0}
+.ice{background:var(--c6)}
+.dark{background:var(--c1);color:var(--c5)}
+.dark h2,.dark h3{color:#fff}
+.eyebrow{font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--c3);margin:0 0 12px}
+.dark .eyebrow{color:var(--c5)}
+.lead{font-size:19px;color:var(--c2);max-width:34em}
+.sec-head{margin-bottom:28px}
+
+/* botoes */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 26px;background:var(--c1);color:#fff;font:600 18px/1.2 var(--body);text-decoration:none;border:2px solid var(--c1);border-radius:2px;cursor:pointer;text-align:center;transition:background .15s}
+.btn:hover{background:var(--c2);border-color:var(--c2)}
+.btn svg{width:22px;height:22px;flex:none}
+.dark .btn,.bar .btn{background:#fff;color:var(--c1);border-color:#fff}
+.dark .btn:hover,.bar .btn:hover{background:var(--c6);border-color:var(--c6)}
+.btn-block{width:100%}
+.btn-ghost{background:transparent;color:#fff;border-color:var(--c4)}
+.dark .btn-ghost{background:transparent;color:#fff;border-color:var(--c4)}
+.dark .btn-ghost:hover{background:var(--c2);border-color:var(--c4)}
+
+/* topo */
+.top{padding:18px 0;border-bottom:1px solid var(--c5)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top img{width:170px;height:auto}
+.tag{display:none;font-weight:600;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--c3)}
+
+/* hero */
+.hero{padding:20px 0 40px}
+.hero .eyebrow{display:none}
+.hero .lead{font-size:17px}
+.hero-grid{display:grid;gap:16px}
+.hero .lead{margin:16px 0 0}
+.hero figure{margin:0}
+.hero figure img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--c5)}
+figcaption{font-size:13px;color:var(--c3);margin-top:6px}
+.price{margin:0 0 18px;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding-left:14px;border-left:3px solid var(--c2)}
+.price small{font-size:16px;color:var(--c2)}
+.price strong{font-family:var(--head);font-weight:700;font-size:44px;line-height:1;color:var(--c1)}
+.price span{font-size:16px;color:var(--c2);flex-basis:100%}
+.hero-cta{margin-top:4px}
+.hero-cta .btn{width:100%}
+
+/* listas */
+.ticks li{position:relative;padding:12px 0 12px 28px;border-bottom:1px solid var(--c5)}
+.ticks li::before{content:"";position:absolute;left:0;top:20px;width:11px;height:11px;background:var(--c3)}
+.dark .ticks li{border-color:var(--c2)}
+.dark .ticks li::before{background:var(--c4)}
+.note{margin:24px 0 0;padding:4px 0 4px 16px;border-left:3px solid var(--c2);color:var(--c2);max-width:40em}
+.cols{display:grid;gap:0 40px}
+.photos{display:grid;gap:20px;margin-top:36px}
+.photos figure{margin:0}
+.photos img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--c5)}
+
+/* investimento */
+.invest{display:grid;gap:20px;align-items:center}
+.big{font-family:var(--head);font-weight:700;color:#fff;font-size:clamp(64px,18vw,104px);line-height:.95;margin:6px 0 0}
+.big small{font:500 20px var(--body);color:var(--c5);margin-right:10px}
+.invest p{max-width:30em}
+
+/* limite */
+.limit{background:var(--c6);border:2px solid var(--c1);padding:28px 22px}
+.limit h2{margin-bottom:14px}
+.limit p{margin:0;font-size:18px;color:var(--c1);max-width:44em}
+.limit .eyebrow{color:var(--c3)}
+
+/* passos */
+.steps{display:grid;gap:0;counter-reset:s}
+.steps li{padding:18px 0 20px;border-top:3px solid var(--c2);display:grid;grid-template-columns:44px 1fr;column-gap:8px}
+.steps li::before{counter-increment:s;content:counter(s);font:700 34px/1 var(--head);color:var(--c3)}
+.steps h3{margin-bottom:4px}
+.steps p{margin:0;font-size:16px;color:var(--c2);grid-column:2}
+.steps h3{grid-column:2}
+.steps li{margin-bottom:12px}
+
+/* publico */
+.who{display:grid;gap:0}
+.who li{padding:20px 0;border-top:1px solid var(--c5)}
+.who h3{margin-bottom:6px}
+.who p{margin:0;color:var(--c2);font-size:16px}
+
+/* faq */
+.faq details{border-top:1px solid var(--c5)}
+.faq details:last-child{border-bottom:1px solid var(--c5)}
+.faq summary{list-style:none;cursor:pointer;min-height:56px;padding:16px 40px 16px 0;position:relative;font:700 23px/1.15 var(--head);color:var(--c1)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:12px;font:500 30px/1 var(--body);color:var(--c3)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin:0 0 18px;color:var(--c2);max-width:42em}
+
+/* quem voa */
+.fly{padding:44px 0}
+.fly p{margin:0;max-width:44em;color:var(--c2);font-size:18px}
+
+/* form */
+.final-grid{display:grid;gap:32px}
+form{display:grid;gap:16px;background:var(--c2);padding:24px 20px;border:1px solid var(--c3)}
+label{display:block;font-weight:600;font-size:15px;color:#fff;margin-bottom:6px}
+label span{font-weight:400;color:var(--c5)}
+input,select{width:100%;min-height:52px;padding:12px 14px;font:400 16px var(--body);color:var(--c1);background:#fff;border:2px solid #fff;border-radius:2px;appearance:none;-webkit-appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--c1) 50%),linear-gradient(135deg,var(--c1) 50%,transparent 50%);background-position:calc(100% - 22px) 22px,calc(100% - 16px) 22px;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+input:focus-visible,select:focus-visible{outline:3px solid var(--c5);outline-offset:2px}
+.hint{font-size:14px;color:var(--c5);margin:0}
+.alt{margin-top:18px}
+
+/* rodape */
+footer{background:var(--c1);color:var(--c5);padding:36px 0 40px;border-top:1px solid var(--c2);font-size:15px}
+footer .wrap{display:grid;gap:18px}
+footer img{width:48px;height:48px}
+footer ul{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer a{text-decoration:none;color:#fff;font-weight:500;display:inline-block;padding:8px 0}
+footer a:hover{text-decoration:underline}
+footer p{margin:0;max-width:44em}
+
+/* barra fixa mobile */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--c1);padding:10px var(--gut) calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--c2);display:flex;align-items:center;gap:14px}
+.bar .t{color:var(--c5);font-size:13px;line-height:1.25;flex:none}
+.bar .t strong{display:block;color:#fff;font:700 20px/1 var(--head)}
+.bar .btn{flex:1;min-height:48px;padding:10px 14px;font-size:16px}
+
+@media (min-width:520px){
+  .tag{display:block}
+  .hero .eyebrow{display:block}
+  .hero .lead{font-size:19px}
+  .hero figure img{aspect-ratio:4/3}
+  .cols{grid-template-columns:1fr 1fr}
+  .photos{grid-template-columns:1fr 1fr}
+  .who{grid-template-columns:1fr 1fr;column-gap:40px}
+  .hero-cta .btn{width:auto}
+}
+@media (min-width:768px){
+  :root{--gut:32px}
+  body{font-size:18px;padding-bottom:0}
+  .bar{display:none}
+  section{padding:84px 0}
+  .invest{grid-template-columns:1.2fr 1fr;gap:56px}
+  .limit{padding:44px 48px}
+  .steps{grid-template-columns:repeat(5,1fr);column-gap:22px}
+  .steps li{display:block;margin-bottom:0}
+  .steps li::before{display:block;margin-bottom:8px}
+  .final-grid{grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  form{padding:32px}
+}
+@media (min-width:960px){
+  .hero{padding:48px 0 80px}
+  .hero-grid{grid-template-columns:5fr 6fr;grid-template-rows:auto auto;gap:28px 56px;align-content:center}
+  .hero-grid>div:first-child{grid-column:1;grid-row:1;align-self:end}
+  .hero-grid>figure{grid-column:2;grid-row:1/3;align-self:center}
+  .hero-grid>.hero-cta{grid-column:1;grid-row:2;align-self:start}
+  .who{grid-template-columns:repeat(4,1fr);column-gap:28px}
+  .who li{border-top:3px solid var(--c2)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a href="https://vetrefly.com.br" aria-label="Vetre Fly, site oficial"><img src="assets/img/logo.png" srcset="assets/img/logo.png 1x, assets/img/logo@2x.png 2x" width="170" height="39" alt="Vetre Fly, monitoramento aéreo inteligente"></a>
+    <span class="tag">Inspeção visual com drone</span>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="t-hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Serviço de entrada</p>
+      <h1 id="t-hero">Inspeção de cobertura em São Luís</h1>
+      <p class="lead">Um registro aéreo do seu telhado, em voo baixo e rente à cobertura, sem precisar subir. Você vê o que está visível e decide com mais informação se vale chamar o engenheiro.</p>
+    </div>
+    <figure>
+      <picture>
+        <source type="image/webp" srcset="assets/img/hero-800.webp 800w, assets/img/hero-1200.webp 1200w, assets/img/hero-1600.webp 1600w" sizes="(min-width:1120px) 600px, (min-width:960px) 52vw, 100vw">
+        <img src="assets/img/hero-1200.jpg" srcset="assets/img/hero-800.jpg 800w, assets/img/hero-1200.jpg 1200w, assets/img/hero-1600.jpg 1600w" sizes="(min-width:1120px) 600px, (min-width:960px) 52vw, 100vw" width="1200" height="900" fetchpriority="high" decoding="async" alt="Telhado metálico com calha e rufo, fotografado em voo baixo, rente à cobertura">
+      </picture>
+      <figcaption>Telhado metálico e calha, em voo baixo, rente à cobertura.</figcaption>
+    </figure>
+    <div class="hero-cta">
+      <p class="price"><small>A partir de</small><strong>R$&nbsp;500</strong><span>Conforme o tamanho da cobertura.</span></p>
+      <a class="btn" href="https://wa.me/5598991020193" data-wa="hero">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c.3 3.2 2.8 5.7 6 6l1.2-1.3-2-1-.9.8c-1-.4-1.9-1.300-2.300-2.300l.8-.9-1-2z" fill="currentColor"/></svg>
+        Pedir inspeção pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE SE VE -->
+<section class="ice" aria-labelledby="t-ve">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Registro visual</p>
+      <h2 id="t-ve">O que se vê na cobertura</h2>
+    </div>
+    <ul class="ticks cols">
+      <li>Telhas quebradas, trincadas ou deslocadas</li>
+      <li>Calhas e rufos soltos, entupidos ou com sujeira acumulada</li>
+      <li>Acúmulo de folhas, lixo e sujeira</li>
+      <li>Empoçamento de água</li>
+      <li>Outros pontos que merecem atenção, marcados no relatório visual</li>
+    </ul>
+    <p class="note">O drone mostra o que está à vista. Ele aponta onde olhar com mais atenção, não explica a causa.</p>
+    <div class="photos">
+      <figure>
+        <picture>
+          <source type="image/webp" srcset="assets/img/rufo-800.webp 800w, assets/img/rufo-1200.webp 1200w" sizes="(min-width:1120px) 540px, (min-width:520px) 46vw, 100vw">
+          <img src="assets/img/rufo-800.jpg" srcset="assets/img/rufo-800.jpg 800w, assets/img/rufo-1200.jpg 1200w" sizes="(min-width:1120px) 540px, (min-width:520px) 46vw, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="Platibanda de alvenaria com rufo, vista de perto ao nível da cobertura">
+        </picture>
+        <figcaption>Rufo e platibanda</figcaption>
+      </figure>
+      <figure>
+        <picture>
+          <source type="image/webp" srcset="assets/img/platibanda-800.webp 800w, assets/img/platibanda-1200.webp 1200w" sizes="(min-width:1120px) 540px, (min-width:520px) 46vw, 100vw">
+          <img src="assets/img/platibanda-800.jpg" srcset="assets/img/platibanda-800.jpg 800w, assets/img/platibanda-1200.jpg 1200w" sizes="(min-width:1120px) 540px, (min-width:520px) 46vw, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="Canto de platibanda ao lado de telha metálica, visto de perto em voo baixo">
+        </picture>
+        <figcaption>Platibanda e telha</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- QUANDO CONTRATAR -->
+<section aria-labelledby="t-quando">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Momento certo</p>
+      <h2 id="t-quando">Quando contratar</h2>
+    </div>
+    <ul class="ticks cols">
+      <li>Depois de chuva forte ou temporal</li>
+      <li>Antes de contratar manutenção ou montar andaime</li>
+      <li>Antes de comprar ou alugar um imóvel</li>
+      <li>Quando aparece mancha no forro ou goteira</li>
+      <li>Como rotina periódica de manutenção predial</li>
+    </ul>
+  </div>
+</section>
+
+<!-- O QUE VOCE RECEBE -->
+<section class="ice" aria-labelledby="t-recebe">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Entrega</p>
+      <h2 id="t-recebe">O que você recebe</h2>
+    </div>
+    <ul class="ticks cols">
+      <li>Fotos de toda a cobertura em alta resolução, com correção de cor</li>
+      <li>Relatório visual com os pontos observados</li>
+      <li>Arquivos em pasta do Drive com acesso restrito aos e-mails cadastrados</li>
+      <li><strong>Prazo: até 48 horas após o voo.</strong></li>
+    </ul>
+  </div>
+</section>
+
+<!-- INVESTIMENTO -->
+<section class="dark" aria-labelledby="t-inv">
+  <div class="wrap invest">
+    <div>
+      <p class="eyebrow">Investimento</p>
+      <h2 id="t-inv" class="sr-only" style="position:absolute;left:-999px">Investimento</h2>
+      <p class="big"><small>a partir de</small>R$&nbsp;500</p>
+    </div>
+    <div>
+      <p>Conforme o tamanho da cobertura. O valor final sai depois que você informa tipo de telhado, área e local.</p>
+      <a class="btn" href="https://wa.me/5598991020193" data-wa="investimento">Saber o valor pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- LIMITE -->
+<section aria-labelledby="t-limite">
+  <div class="wrap">
+    <div class="limit">
+      <p class="eyebrow">Limite do serviço</p>
+      <h2 id="t-limite">O que a inspeção não substitui</h2>
+      <p>Não substitui vistoria presencial, laudo de engenharia nem avaliação estrutural. É um registro visual. Se algo pedir análise técnica, as imagens ajudam o engenheiro responsável a ir direto ao ponto, com menos tempo no telhado.</p>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="ice" aria-labelledby="t-como">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Passo a passo</p>
+      <h2 id="t-como">Como funciona</h2>
+    </div>
+    <ol class="steps">
+      <li><h3>Pedido</h3><p>Você chama no WhatsApp (98) 99102-0193.</p></li>
+      <li><h3>Qualificação</h3><p>Perguntamos tipo de cobertura, tamanho, local e prazo desejado.</p></li>
+      <li><h3>Agendamento</h3><p>Combinamos a data do voo e confirmamos o valor.</p></li>
+      <li><h3>Voo</h3><p>Voo baixo, rente à cobertura, para ver os detalhes. Depende de clima e de autorização de espaço aéreo (SARPAS).</p></li>
+      <li><h3>Entrega</h3><p>Imagens e relatório visual em pasta do Drive, até 48 horas após o voo.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PARA QUEM -->
+<section aria-labelledby="t-quem">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Para quem é</p>
+      <h2 id="t-quem">Quem costuma pedir</h2>
+    </div>
+    <ul class="who">
+      <li><h3>Síndicos e administradoras</h3><p>Registro da cobertura do condomínio, sem ninguém subir.</p></li>
+      <li><h3>Indústrias e galpões</h3><p>Grandes coberturas registradas de uma vez, sem andaime.</p></li>
+      <li><h3>Igrejas</h3><p>Telhados altos e de difícil acesso, vistos de perto.</p></li>
+      <li><h3>Lojas e proprietários</h3><p>Para conferir o telhado antes de manutenção, compra ou aluguel.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="ice faq" aria-labelledby="t-faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Dúvidas</p>
+      <h2 id="t-faq">Perguntas frequentes</h2>
+    </div>
+    <details>
+      <summary>Isso substitui o trabalho do engenheiro?</summary>
+      <p>Não. É um registro visual que ajuda a decidir se vale chamar o engenheiro. Se for preciso análise técnica, o engenheiro responsável usa as imagens como apoio.</p>
+    </details>
+    <details>
+      <summary>Preciso subir no telhado ou montar andaime?</summary>
+      <p>Não para o registro. O drone faz as imagens da cobertura sem que ninguém suba.</p>
+    </details>
+    <details>
+      <summary>E se chover ou o tempo não ajudar?</summary>
+      <p>O voo depende de clima e de autorização de espaço aéreo. Nesse caso, reagendamos.</p>
+    </details>
+    <details>
+      <summary>Como recebo os arquivos?</summary>
+      <p>Em pasta do Drive com acesso restrito aos e-mails cadastrados.</p>
+    </details>
+    <details>
+      <summary>Atendem fora de São Luís?</summary>
+      <p>Atendemos todo o Maranhão. Outros estados, mediante proposta com logística.</p>
+    </details>
+  </div>
+</section>
+
+<!-- QUEM VOA -->
+<section class="fly" aria-labelledby="t-voa">
+  <div class="wrap">
+    <p class="eyebrow">Quem voa</p>
+    <h2 id="t-voa" style="margin-bottom:14px">Vetre Fly</h2>
+    <p>Operadora técnica de drone em São Luís, com certificação ANAC e autorização DECEA. Os voos seguem as regras do espaço aéreo (SARPAS).</p>
+  </div>
+</section>
+
+<!-- CTA FINAL + FORM -->
+<section class="dark" id="pedir" aria-labelledby="t-final">
+  <div class="wrap final-grid">
+    <div>
+      <p class="eyebrow">Peça agora</p>
+      <h2 id="t-final">Peça sua inspeção pelo WhatsApp</h2>
+      <p style="margin-top:16px;max-width:28em">Conte o tipo de telhado, o bairro e a área aproximada. A mensagem abre pronta no seu WhatsApp, e você revisa antes de enviar.</p>
+      <p class="alt"><a class="btn btn-ghost" href="https://wa.me/5598991020193" data-wa="final">Prefiro chamar sem preencher</a></p>
+    </div>
+    <form id="form" novalidate>
+      <div>
+        <label for="tipo">Tipo de cobertura</label>
+        <select id="tipo" name="tipo" required>
+          <option value="">Selecione</option>
+          <option>Metálica</option>
+          <option>Cerâmica</option>
+          <option>Laje</option>
+          <option>Outro</option>
+        </select>
+      </div>
+      <div>
+        <label for="bairro">Bairro</label>
+        <input id="bairro" name="bairro" type="text" required autocomplete="off" placeholder="Ex.: Cohama">
+      </div>
+      <div>
+        <label for="area">Área aproximada <span>(opcional)</span></label>
+        <input id="area" name="area" type="text" inputmode="text" autocomplete="off" placeholder="Ex.: 300 m²">
+      </div>
+      <p id="erro" class="hint" role="alert" style="color:#fff;font-weight:600" hidden>Informe o tipo de cobertura e o bairro.</p>
+      <button class="btn btn-block" type="submit">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c.3 3.2 2.8 5.7 6 6l1.2-1.3-2-1-.9.8c-1-.4-1.9-1.300-2.300-2.300l.8-.9-1-2z" fill="currentColor"/></svg>
+        Enviar pelo WhatsApp</button>
+      <p class="hint">Nada é enviado a servidor. Os dados só viram texto da mensagem no seu WhatsApp.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/img/icone-branco.png" width="48" height="48" alt="Vetre Fly">
+    <ul>
+      <li><a href="https://wa.me/5598991020193" data-wa="rodape">WhatsApp (98) 99102-0193</a></li>
+      <li><a href="https://vetrefly.com.br">vetrefly.com.br</a></li>
+      <li><a href="https://instagram.com/vetrefly">@vetrefly</a></li>
+    </ul>
+    <p>Vetre Fly, operadora técnica de drone em São Luís, MA. A inspeção visual com drone é um registro de imagens e não substitui vistoria presencial nem avaliação de engenheiro.</p>
+    <p>Privacidade: esta página não armazena dados. A mensagem só é enviada quando você toca no botão do WhatsApp.</p>
+  </div>
+</footer>
+
+<div class="bar">
+  <div class="t">A partir de<strong>R$&nbsp;500</strong></div>
+  <a class="btn" href="https://wa.me/5598991020193" data-wa="barra-fixa">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c.3 3.2 2.8 5.7 6 6l1.2-1.3-2-1-.9.8c-1-.4-1.9-1.300-2.300-2.300l.8-.9-1-2z" fill="currentColor"/></svg>
+    Pedir inspeção</a>
+</div>
+
+<script>
+(function () {
+  var NUM = "5598991020193";
+  var BASE = "Olá! Vi a página da inspeção de cobertura";
+
+  // Gancho para a campanha. Ligar o evento Lead aqui quando o Pixel Meta for colado no head.
+  // Exemplo (NAO ativo): if (window.fbq) { fbq('track', 'Lead'); }
+  function trackLead(origem) { /* vazio até a campanha ser ativada */ }
+  window.trackLead = trackLead;
+
+  function limpa(v) {
+    return (v || "").replace(/[\r\n]+/g, " ").replace(/[^\wÀ-ſ\-\.\+ ]/g, "").trim().slice(0, 40);
+  }
+
+  function origem() {
+    var p, partes = [];
+    try { p = new URLSearchParams(window.location.search); } catch (e) { return ""; }
+    ["utm_source", "utm_medium", "utm_campaign", "utm_content"].forEach(function (k) {
+      var v = limpa(p.get(k));
+      if (v) partes.push(v);
+    });
+    if (p.has("fbclid")) partes.push("fbclid");
+    return partes.length ? "(origem: " + partes.join(" / ") + ")" : "";
+  }
+
+  function waUrl(msg) {
+    var o = origem();
+    return "https://wa.me/" + NUM + "?text=" + encodeURIComponent(msg + (o ? "\n" + o : ""));
+  }
+
+  var padrao = BASE + ". Quero saber o valor.";
+  var links = document.querySelectorAll("a[data-wa]");
+  Array.prototype.forEach.call(links, function (a) {
+    a.href = waUrl(padrao);
+    a.addEventListener("click", function () {
+      a.href = waUrl(padrao);
+      trackLead(a.getAttribute("data-wa"));
+    });
+  });
+
+  var form = document.getElementById("form");
+  var erro = document.getElementById("erro");
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var tipo = form.tipo.value.trim();
+    var bairro = form.bairro.value.replace(/\s+/g, " ").trim().slice(0, 80);
+    var area = form.area.value.replace(/\s+/g, " ").trim().slice(0, 40);
+    if (!tipo || !bairro) { erro.hidden = false; (tipo ? form.bairro : form.tipo).focus(); return; }
+    erro.hidden = true;
+    var msg = BASE + ". Tipo de telhado: " + tipo + ". Bairro: " + bairro + "." +
+      (area ? " Área aproximada: " + area + "." : "") + " Quero saber o valor.";
+    trackLead("formulario");
+    window.location.href = waUrl(msg);
+  });
+})();
+</script>
+</body>
+</html>
